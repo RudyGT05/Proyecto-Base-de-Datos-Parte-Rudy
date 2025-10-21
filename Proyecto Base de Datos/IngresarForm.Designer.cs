@@ -114,6 +114,7 @@
             comboBoxUnidadMedida.Name = "comboBoxUnidadMedida";
             comboBoxUnidadMedida.Size = new Size(133, 23);
             comboBoxUnidadMedida.TabIndex = 92;
+            comboBoxUnidadMedida.SelectedIndexChanged += comboBoxUnidadMedida_SelectedIndexChanged;
             // 
             // labelCategoria
             // 

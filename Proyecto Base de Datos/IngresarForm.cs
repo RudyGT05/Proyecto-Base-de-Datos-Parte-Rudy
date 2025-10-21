@@ -23,6 +23,7 @@ namespace Proyecto_Base_de_Datos
 
 
 
+
         public IngresarForm()
         {
             InitializeComponent();
@@ -42,7 +43,7 @@ namespace Proyecto_Base_de_Datos
             CargarComboBox(comboBoxProveedor, "Invt.Tb_Proveedores", "Proveedor_Id", "Proveedor_Nombre");
             CargarComboBox(comboBoxTipoServicioProducto, "Invt.Tb_ServiciosBienes", "ServicioBien_Id", "ServicioBien_Nombre");
             CargarComboBox(comboBoxCategoria, "Invt.Tb_Categorias", "Categoria_Id", "Categoria_Nombre");
-
+            
             comboBoxUnidadMedida.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxProveedor.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxTipoServicioProducto.DropDownStyle = ComboBoxStyle.DropDownList;

@@ -17,6 +17,7 @@ namespace Proyecto_Base_de_Datos
     {
         private string connectionString = "Data Source=192.168.116.129\\MYISTANCE;Initial Catalog=Db_EmpresaDev;User ID=admin_inventario;Password=Adm!n2025$;Encrypt=True;TrustServerCertificate=True;";
 
+
         public BuscarForm()
         {
             InitializeComponent();
